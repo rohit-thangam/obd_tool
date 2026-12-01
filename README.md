@@ -47,8 +47,8 @@ obd_project/
 
 1. **Clone the repository**:
    ```bash
-   git clone git@github.com:AlexLangan/obd_project.git
-   cd obd_project
+   git clone https://github.com/rohit-thangam/obd_tool.git
+   cd obd_tool
    ```
 
 2. **Create a virtual environment**:
